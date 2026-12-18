@@ -29,6 +29,7 @@
 
 #include <Arduino.h>
 #include <sys/time.h>  
+#include <ctime>
 
 // Synchronize time with NTP servers and waits for completition. Prints waiting progress and final synchronized time to the serial.
 // Accurate time is necessary for certificate validion and writing points in batch
